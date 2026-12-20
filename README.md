@@ -26,6 +26,15 @@ Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, 
 - 🚗 **[Sonddar Sat](https://portfolio-omega-ivory-17.vercel.app/sonddar)** — site institucional de rastreamento veicular com **PageSpeed 100/100** em mobile e desktop (LCP 0,9s, CLS zero).
 - 🖋️ **[Herisca](https://portfolio-omega-ivory-17.vercel.app/herisca)** — sistema white label de agendamento para tatuadores, no ar, com prévia da tattoo no corpo do cliente e envio direto para o WhatsApp do estúdio.
 
+## Na mídia
+
+O **SmartEye**, sistema cujas telas prototipei e desenvolvi com o time de desenvolvedores do qual eu fazia parte na HEX360, opera em São Paulo como **Muralha Paulista**. Algumas notícias sobre o programa:
+
+- [Tecnologia contra o crime: como o Muralha Paulista aumentou prisões e ampliou a segurança em SP](https://www.agenciasp.sp.gov.br/sp-pod/tecnologia-contra-o-crime-como-o-muralha-paulista-aumentou-prisoes-em-ate-40-e-ampliou-a-seguranca-em-sp/) — **Agência SP**: mais de 10 mil prisões desde 2024, com câmeras, leitura de placas e reconhecimento facial integrados.
+- [Muralha Paulista leva à prisão de indiciado por sequestro, tortura e morte de PM](https://www.agenciasp.sp.gov.br/seguranca-publica/muralha-paulista-leva-a-prisao-de-indiciado-por-sequestro-tortura-e-morte-de-pm/) — **Agência SP**: reconhecimento facial identificou o foragido mesmo após ele fornecer nome falso.
+- [PM-SP prende dois procurados pela Justiça durante Palmeiras x Flamengo](https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/22/pm-sp-prende-dois-procurados-pela-justila-durante-palmeiras-x-flamengo.ghtm) — **UOL**: identificação de torcedores procurados nos portões do estádio com auxílio do Muralha Paulista.
+- [Muralha Paulista: PM de SP prende dois procurados pela Justiça durante jogo entre Palmeiras e Flamengo](https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-prende-dois-procurados-pela-justica-durante-jogo-entre-palmeiras-e-flamengo/) — **Agência SP**: parceria com os clubes paulistas para identificar procurados e localizar desaparecidos.
+
 ## Stack
 
 **Design**
