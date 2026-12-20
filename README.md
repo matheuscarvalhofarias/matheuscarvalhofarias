@@ -18,10 +18,11 @@
 
 Web designer com foco em **UI/UX**: desenho interfaces no Figma, monto o site e cuido para ele nascer rápido e encontrável — SEO e Core Web Vitals desde o layout, não como remendo no final.
 
-Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, e pela **HEX360** como Front-End Developer, onde coordenei o time de desenvolvimento e prototipei as telas dos produtos Skyfield e SmartEye junto com a equipe.
+Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, e pela **HEX360** como Front-End Developer, onde coordenei o time de desenvolvimento e prototipei as telas dos produtos Skyfield e **SmartEye** junto com a equipe.
 
 ## Provas rápidas
 
+- 👁️ **SmartEye (HEX360)** — plataforma de videomonitoramento inteligente e análise geoespacial para segurança pública; prototipei as telas junto com o time. É a mesma frente tecnológica do **Muralha Paulista** em São Paulo — câmeras, reconhecimento facial e alertas em tempo real para as forças policiais — programa que, segundo a Agência SP, contribuiu diretamente para **mais de 10 mil prisões no estado desde 2024**, incluindo foragidos da Justiça. [Notícia da Agência SP](https://www.agenciasp.sp.gov.br/sp-pod/tecnologia-contra-o-crime-como-o-muralha-paulista-aumentou-prisoes-em-ate-40-e-ampliou-a-seguranca-em-sp/)
 - 🚗 **[Sonddar Sat](https://portfolio-omega-ivory-17.vercel.app/sonddar)** — site institucional de rastreamento veicular com **PageSpeed 100/100** em mobile e desktop (LCP 0,9s, CLS zero).
 - 🖋️ **[Herisca](https://portfolio-omega-ivory-17.vercel.app/herisca)** — sistema white label de agendamento para tatuadores, no ar, com prévia da tattoo no corpo do cliente e envio direto para o WhatsApp do estúdio.
 
@@ -30,6 +31,8 @@ Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, 
 **Design**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=black)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=black)
 ![UI/UX](https://img.shields.io/badge/UI%2FUX-000000?style=flat-square)
 ![Design Systems](https://img.shields.io/badge/Design_Systems-000000?style=flat-square)
 
@@ -51,14 +54,14 @@ Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, 
 
 ## GitHub em números
 
-<div align="center">
+<div align="left">
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=matheuscarvalhofarias&show_icons=true&hide_border=true&theme=default&locale=pt-br" alt="Estatísticas do GitHub do Matheus" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuscarvalhofarias&layout=compact&hide_border=true&theme=default&locale=pt-br" alt="Linguagens mais usadas" />
 
 </div>
 
-## 🐍 A cobrinha comendo meus commits
+## Meus Commits
 
 <div align="center">
 
