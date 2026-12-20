@@ -18,11 +18,11 @@
 
 Web designer com foco em **UI/UX**: desenho interfaces no Figma, monto o site e cuido para ele nascer rápido e encontrável — SEO e Core Web Vitals desde o layout, não como remendo no final.
 
-Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, e pela **HEX360** como Front-End Developer, onde coordenei o time de desenvolvimento e prototipei as telas dos produtos Skyfield e **SmartEye** junto com a equipe.
+Passei pelo **Portal iG** como WordPress Developer, criando sites de marketing, e pela **HEX360** como Front-End Developer, onde coordenei o time de desenvolvimento e prototipei e desenvolvi as telas dos produtos Skyfield e **SmartEye** junto com os devs.
 
 ## Provas rápidas
 
-- 👁️ **[SmartEye (HEX360)](https://portfolio-omega-ivory-17.vercel.app/smarteye)** — plataforma de videomonitoramento inteligente e análise geoespacial para segurança pública; prototipei as telas junto com o time. Em São Paulo ele opera como **Muralha Paulista** — câmeras, reconhecimento facial e alertas em tempo real para as forças policiais — sistema que, segundo a Agência SP, contribuiu diretamente para **mais de 10 mil prisões no estado desde 2024**, incluindo foragidos da Justiça. [Notícia da Agência SP](https://www.agenciasp.sp.gov.br/sp-pod/tecnologia-contra-o-crime-como-o-muralha-paulista-aumentou-prisoes-em-ate-40-e-ampliou-a-seguranca-em-sp/)
+- 👁️ **[SmartEye (HEX360)](https://portfolio-omega-ivory-17.vercel.app/smarteye)** — plataforma de videomonitoramento inteligente e análise geoespacial para segurança pública; prototipei e desenvolvi as telas junto com os devs. Em São Paulo ele opera como **Muralha Paulista** — câmeras, reconhecimento facial e alertas em tempo real para as forças policiais — sistema que, segundo a Agência SP, contribuiu diretamente para **mais de 10 mil prisões no estado desde 2024**, incluindo foragidos da Justiça. [Notícia da Agência SP](https://www.agenciasp.sp.gov.br/sp-pod/tecnologia-contra-o-crime-como-o-muralha-paulista-aumentou-prisoes-em-ate-40-e-ampliou-a-seguranca-em-sp/)
 - 🚗 **[Sonddar Sat](https://portfolio-omega-ivory-17.vercel.app/sonddar)** — site institucional de rastreamento veicular com **PageSpeed 100/100** em mobile e desktop (LCP 0,9s, CLS zero).
 - 🖋️ **[Herisca](https://portfolio-omega-ivory-17.vercel.app/herisca)** — sistema white label de agendamento para tatuadores, no ar, com prévia da tattoo no corpo do cliente e envio direto para o WhatsApp do estúdio.
 
